@@ -38,7 +38,7 @@
         <li>
           <span class="work-label">(to apprear in) CPP 2027</span>
           <div>
-            <h3>Bootstrapping a Verified Compiler for an Imperative Language in Rocq and HOL4</h3>
+            <h3><a href="papers/bootstrapping_cpp27.pdf">Bootstrapping a Verified Compiler for an Imperative Language in Rocq and HOL4</a></h3>
             <p class="entry-meta"><strong>Kacper F. Korban</strong>, Magnus O. Myreen, Clément Pit-Claudel</p>
             <details>
               <summary>Abstract</summary>
